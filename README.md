@@ -1,16 +1,12 @@
 <div align="center">
 
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b21a8,100:a960ff&height=150&section=header&text=Ruchit%20Das&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
-
-<!-- Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=A960FF&center=true&vCenter=true&width=520&lines=AI+Engineer+%C2%B7+Agentic+Systems;Reliability+is+engineered%2C+not+prompted;Building+reliable+AI%2C+one+verified+loop+at+a+time" alt="Typing SVG"/>
-
-<br/>
+<img src="assets/banner.svg" width="100%" alt="Ruchit Das, agentic systems engineer"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=a960ff)](https://portfolio-2026-bice-three.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=a960ff)](https://www.linkedin.com/in/ruchit-das-ai)
 [![Dev.to](https://img.shields.io/badge/Dev.to-0d1117?style=flat-square&logo=devdotto&logoColor=a960ff)](https://dev.to/rcids)
+
+<img src="assets/project-map.svg" width="100%" alt="Map of my public repositories"/>
 
 </div>
 
@@ -18,9 +14,29 @@
 
 AI engineer focused on **agentic systems** — multi-agent orchestration, local-first RAG, and the infrastructure that makes LLM agents actually reliable. I build across the stack: Python backends, LangGraph pipelines, React/Next.js frontends, and the occasional Rust tool.
 
-- 🔭 Now: neuro-symbolic RAG, multi-agent trading systems, cross-lingual speech ML
+- 🔭 Now: LLM evaluation, Claude Code tooling, MCP security, reinforcement learning
 - 🌱 Practicing: **Harness Engineering** — treating the agent's environment as the product
 - 💬 Ask me about: RAG, LangGraph, MCP servers, multi-agent design
+
+<br/>
+
+## Latest work
+
+<div align="center">
+
+<a href="https://github.com/Rcidshacker/rocket-kun"><img src="assets/card-rocket-kun.svg" width="400" alt="rocket-kun: Teaching a lunar lander to land with PPO: reward hacking, reward shaping, and copying a teacher first."/></a>
+<a href="https://github.com/Rcidshacker/auditbench"><img src="assets/card-auditbench.svg" width="400" alt="auditbench: EU AI Act pre-screener that checks long technical files section by section, built on a pre-registered study."/></a>
+<a href="https://github.com/Rcidshacker/Symphony"><img src="assets/card-Symphony.svg" width="400" alt="Symphony: A terminal music player that understands what you want to hear. Local files, YouTube and synced lyrics."/></a>
+<a href="https://github.com/Rcidshacker/mcp-signature-firewall"><img src="assets/card-mcp-signature-firewall.svg" width="400" alt="mcp-signature-firewall: Cost and latency optimizer for an LLM attack classifier on MCP traffic. Work in progress."/></a>
+<a href="https://github.com/Rcidshacker/jev-tools"><img src="assets/card-jev-tools.svg" width="400" alt="jev-tools: Claude Code plugin where a tiny decision model makes the cheap, frequent judgments. Shadow mode by default."/></a>
+<a href="https://github.com/Rcidshacker/primitive-gpu"><img src="assets/card-primitive-gpu.svg" width="400" alt="primitive-gpu: Turns images into geometric shapes, with the shape search running on the GPU. CUDA port of fogleman/primitive."/></a>
+
+</div>
+
+- 🔗 Try it: [AuditBench Screener](https://auditbench-screener.vercel.app) · [Rocket-kun interactive chart](https://rcidshacker.github.io/rocket-kun/)
+- ✍️ Write-up: [I built a Claude Code plugin around a model that only answers yes/no](https://dev.to/rcids/i-built-a-claude-code-plugin-around-a-model-that-only-answers-yesno-what-worked-what-failed-1ecj)
+- 🛠️ Also recently: [architecture-planner](https://github.com/Rcidshacker/architecture-planner) · [portfolio-2026](https://github.com/Rcidshacker/portfolio-2026)
+- 🤝 Contributing to: [Mitihar_dietician](https://github.com/niharika797/Mitihar_dietician), an AI-powered dietetics platform
 
 <br/>
 
@@ -48,61 +64,19 @@ objective (AGENTS.md) → init → run task ⟲ runtime feedback
 
 <br/>
 
-## Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 [local-clara-agent](https://github.com/Rcidshacker/local-clara-agent)
-Neuro-symbolic RAG agent, fully local. Hybrid memory (vector + knowledge graph), HyDE retrieval, self-correcting web fallback.
-<br/><sub><code>Python · LangGraph · DSPy · Ollama</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [Multi-AI-Agent](https://github.com/Rcidshacker/Multi-AI-Agent)
-Four agents — research, write, review, publish — that ship finished tech articles to Dev.to autonomously.
-<br/><sub><code>Python · LangGraph · Llama 3.1 · Flutter</code></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🩺 [parkinson-speech-detection](https://github.com/Rcidshacker/parkinson-speech-detection)
-Cross-lingual Parkinson's detection from voice. 88-feature eGeMAPS pipeline, 7-model evaluation across Spanish/English/Italian datasets.
-<br/><sub><code>Python · scikit-learn · openSMILE</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 [autotrade-ai](https://github.com/Rcidshacker/autotrade-ai)
-Multi-agent trading platform where 8 investor personas debate every trade before execution.
-<br/><sub><code>Next.js · TypeScript · Python</code></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎵 [Symphony](https://github.com/Rcidshacker/Symphony)
-AI-powered terminal music player for developers who never leave the shell.
-<br/><sub><code>Rust</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🗂️ [Obsidian-MCP-server](https://github.com/Rcidshacker/Obsidian-MCP-server)
-MCP server giving Claude full read/write access to an Obsidian vault — notes as agent memory.
-<br/><sub><code>TypeScript · MCP SDK</code></sub>
-
-</td>
-</tr>
-</table>
+## Up close
 
 <div align="center">
-<sub>33 more projects — agents, trading, CV, full-stack — on <a href="https://github.com/Rcidshacker?tab=repositories">the repos tab</a>.</sub>
+
+<a href="https://github.com/Rcidshacker/local-clara-agent"><img src="assets/card-local-clara-agent.svg" width="400" alt="local-clara-agent: Neuro-symbolic RAG agent, fully local. Hybrid memory, HyDE retrieval, self-correcting web fallback."/></a>
+<a href="https://github.com/Rcidshacker/Multi-AI-Agent"><img src="assets/card-Multi-AI-Agent.svg" width="400" alt="Multi-AI-Agent: Four agents that research, write, review and publish tech articles to Dev.to on their own."/></a>
+<a href="https://github.com/Rcidshacker/parkinson-speech-detection"><img src="assets/card-parkinson-speech-detection.svg" width="400" alt="parkinson-speech-detection: Cross-lingual Parkinson's detection from voice, with an 88-feature eGeMAPS pipeline."/></a>
+<a href="https://github.com/Rcidshacker/autotrade-ai"><img src="assets/card-autotrade-ai.svg" width="400" alt="autotrade-ai: Multi-agent trading platform where 8 investor personas debate every trade before execution."/></a>
+<a href="https://github.com/Rcidshacker/airmouse"><img src="assets/card-airmouse.svg" width="400" alt="airmouse: Gesture-controlled virtual mouse for Windows, using MediaPipe to track both hands through a webcam."/></a>
+<a href="https://github.com/Rcidshacker/Obsidian-MCP-server"><img src="assets/card-Obsidian-MCP-server.svg" width="400" alt="Obsidian-MCP-server: MCP server giving Claude read and write access to an Obsidian vault: notes as agent memory."/></a>
+
+<sub>More projects — agents, trading, CV, full-stack — on <a href="https://github.com/Rcidshacker?tab=repositories">the repos tab</a>.</sub>
+
 </div>
 
 <br/>
@@ -119,16 +93,11 @@ MCP server giving Claude full read/write access to an Obsidian vault — notes a
 
 <br/>
 
-## Stats
+## Activity
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Rcidshacker&show_icons=true&hide_border=true&bg_color=00000000&title_color=a960ff&icon_color=a960ff&text_color=8b949e&count_private=true" alt="GitHub stats"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rcidshacker&layout=compact&hide_border=true&bg_color=00000000&title_color=a960ff&text_color=8b949e" alt="Top languages"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rcidshacker&bg_color=00000000&color=8b949e&line=a960ff&point=ffffff&area=true&hide_border=true" width="92%" alt="Contribution graph"/>
+<img src="assets/activity.svg" width="100%" alt="Contribution activity for the last 26 weeks"/>
 
 <br/><br/>
 
@@ -138,12 +107,5 @@ MCP server giving Claude full read/write access to an Obsidian vault — notes a
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rcidshacker/Rcidshacker/output/github-snake.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rcidshacker/Rcidshacker/output/github-snake-dark.svg">
 </picture>
-
-</div>
-
-<div align="center">
-
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a960ff,50:6b21a8,100:0d1117&height=90&section=footer" width="100%"/>
 
 </div>
